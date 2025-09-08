@@ -1,0 +1,48 @@
+{
+  "batch_number": 1,
+  "processing_date": "2025-09-08",
+  "companies_processed": 4,
+  "results": [
+    {
+      "row_number": 32,
+      "company_name": "Agencytwofifteen",
+      "city": "Fort Worth",
+      "state": "Texas",
+      "phone": {"number": null, "confidence": 0},
+      "email": {"address": null, "confidence": 0},
+      "website": {"url": null, "confidence": 0},
+      "address": null,
+      "notes": "Company not found in search results"
+    },
+    {
+      "row_number": 35,
+      "company_name": "AKQA",
+      "city": "San Francisco",
+      "state": "California",
+      "phone": {"number": "(415) 645-9400", "confidence": 9},
+      "email": {"address": null, "confidence": 0},
+      "website": {"url": "www.akqa.com", "confidence": 10},
+      "address": "360 3rd St, San Francisco, CA 94107"
+    },
+    {
+      "row_number": 44,
+      "company_name": "Amp Agency",
+      "city": "Boston",
+      "state": "Massachusetts",
+      "phone": {"number": "(617) 837-8100", "confidence": 9},
+      "email": {"address": null, "confidence": 0},
+      "website": {"url": "www.ampagency.com", "confidence": 10},
+      "address": "3 Center Plaza, Suite 505, Boston, MA 02108"
+    },
+    {
+      "row_number": 47,
+      "company_name": "Anderson Direct Marketing",
+      "city": "Richmond",
+      "state": "Virginia",
+      "phone": {"number": "(888) 694-5094", "confidence": 8},
+      "email": {"address": "hr@andersondd.com", "confidence": 7},
+      "website": {"url": "www.andersondd.com", "confidence": 9},
+      "address": "12650 Danielson Ct, Poway, CA"
+    }
+  ]
+}

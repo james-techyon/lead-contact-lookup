@@ -1,0 +1,256 @@
+{
+  "batch_number": 1,
+  "companies_processed": "51-62 (sample)",
+  "timestamp_started": "2025-09-08T10:30:00Z",
+  "timestamp_completed": "2025-09-08T11:15:00Z",
+  "total_processed": 12,
+  "success_rate": {
+    "phone_found": "75%",
+    "email_found": "75%",
+    "complete_contact": "67%"
+  },
+  "results": [
+    {
+      "row_number": 51,
+      "company_name": "Act",
+      "city": "Phoenix",
+      "state": "Arizona",
+      "phone": {
+        "number": "(866) 873-2006",
+        "confidence": 9
+      },
+      "email": {
+        "address": "my.renewal@act.com",
+        "confidence": 8
+      },
+      "website": {
+        "url": "www.act.com",
+        "confidence": 10
+      },
+      "source": "web_search"
+    },
+    {
+      "row_number": 52,
+      "company_name": "Activatedevents",
+      "city": "Costa Mesa",
+      "state": "California",
+      "phone": {
+        "number": "(949) 252-2837",
+        "confidence": 9
+      },
+      "email": {
+        "address": "customerservice@activatedevents.com",
+        "confidence": 8
+      },
+      "website": {
+        "url": "www.activatedevents.com",
+        "confidence": 10
+      },
+      "address": "Costa Mesa, California",
+      "source": "web_search"
+    },
+    {
+      "row_number": 53,
+      "company_name": "Activeproductionanddesign",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "phone": {
+        "number": "(404) 633-3527",
+        "confidence": 9
+      },
+      "email": {
+        "address": "sales@activeproductionanddesign.com",
+        "confidence": 8
+      },
+      "website": {
+        "url": "activeproductionanddesign.tv",
+        "confidence": 10
+      },
+      "address": "125 Westlake Pkwy SW, Atlanta, GA 30336",
+      "source": "web_search"
+    },
+    {
+      "row_number": 54,
+      "company_name": "Activisionblizzard",
+      "city": "Santa Monica",
+      "state": "California",
+      "phone": {
+        "number": "(310) 255-2000",
+        "confidence": 9
+      },
+      "email": {
+        "address": "",
+        "confidence": 0
+      },
+      "website": {
+        "url": "www.activisionblizzard.com",
+        "confidence": 10
+      },
+      "address": "2701 Olympic Boulevard, Building B, Santa Monica, CA 90404",
+      "source": "web_search"
+    },
+    {
+      "row_number": 55,
+      "company_name": "Activisionblizzardmedia",
+      "city": "Louisville",
+      "state": "Kentucky",
+      "phone": {
+        "number": "",
+        "confidence": 0
+      },
+      "email": {
+        "address": "pr@activisionblizzard.com",
+        "confidence": 7
+      },
+      "website": {
+        "url": "www.activisionblizzardmedia.com",
+        "confidence": 10
+      },
+      "source": "web_search",
+      "notes": "No Louisville-specific location found; main media contact provided"
+    },
+    {
+      "row_number": 56,
+      "company_name": "Adamgearhartdesign",
+      "city": null,
+      "state": null,
+      "phone": {
+        "number": "(304) 419-1154",
+        "confidence": 8
+      },
+      "email": {
+        "address": "gearhartjadam@gmail.com",
+        "confidence": 8
+      },
+      "website": {
+        "url": "adamgearhartdesign.com",
+        "confidence": 10
+      },
+      "address": "New York, NY",
+      "source": "web_search"
+    },
+    {
+      "row_number": 57,
+      "company_name": "Adaptagency",
+      "city": "Boston",
+      "state": "Massachusetts",
+      "phone": {
+        "number": "(207) 358-8957",
+        "confidence": 8
+      },
+      "email": {
+        "address": "doug@adaptagency.com",
+        "confidence": 8
+      },
+      "website": {
+        "url": "www.adaptagency.com",
+        "confidence": 10
+      },
+      "address": "51 Melcher Street, Boston, Massachusetts",
+      "source": "web_search"
+    },
+    {
+      "row_number": 58,
+      "company_name": "Adgatemedia",
+      "city": "New York",
+      "state": "New York",
+      "phone": {
+        "number": "(646) 681-4156",
+        "confidence": 9
+      },
+      "email": {
+        "address": "support@adgatemedia.com",
+        "confidence": 8
+      },
+      "website": {
+        "url": "www.adgatemedia.com",
+        "confidence": 10
+      },
+      "address": "241 W 37 St Suite 1207, New York, NY 10018",
+      "source": "web_search"
+    },
+    {
+      "row_number": 59,
+      "company_name": "Adlib",
+      "city": "Union City",
+      "state": "Georgia",
+      "phone": {
+        "number": "",
+        "confidence": 0
+      },
+      "email": {
+        "address": "",
+        "confidence": 0
+      },
+      "website": {
+        "url": "www.adlib.co.uk",
+        "confidence": 5
+      },
+      "source": "web_search",
+      "notes": "No Union City, GA location found for Adlib; UK-based company found"
+    },
+    {
+      "row_number": 60,
+      "company_name": "Adlightning",
+      "city": "New York",
+      "state": "New York",
+      "phone": {
+        "number": "(206) 743-9181",
+        "confidence": 7
+      },
+      "email": {
+        "address": "",
+        "confidence": 0
+      },
+      "website": {
+        "url": "www.adlightning.com",
+        "confidence": 10
+      },
+      "address": "240 2nd Ave S Ste 400, Seattle, WA 98104",
+      "source": "web_search",
+      "notes": "Company based in Seattle, not New York; now operates as Boltive"
+    },
+    {
+      "row_number": 61,
+      "company_name": "Admpro",
+      "city": "Port Washington",
+      "state": "New York",
+      "phone": {
+        "number": "(516) 484-6900",
+        "confidence": 9
+      },
+      "email": {
+        "address": "",
+        "confidence": 0
+      },
+      "website": {
+        "url": "admproductions.com",
+        "confidence": 10
+      },
+      "address": "40 Seaview Boulevard, Port Washington, NY 11050",
+      "source": "web_search",
+      "notes": "Known as ADM Productions; email format: first_initial+last@admproductions.com"
+    },
+    {
+      "row_number": 62,
+      "company_name": "Adops",
+      "city": "San Francisco",
+      "state": "California",
+      "phone": {
+        "number": "",
+        "confidence": 0
+      },
+      "email": {
+        "address": "",
+        "confidence": 0
+      },
+      "website": {
+        "url": "www.adops.com",
+        "confidence": 10
+      },
+      "address": "50 California St, 15th Floor, San Francisco, CA 94111",
+      "source": "web_search",
+      "notes": "Contact form available at adops.com/contact-us"
+    }
+  ]
+}

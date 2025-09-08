@@ -1,0 +1,48 @@
+{
+  "batch_number": 1,
+  "processing_date": "2025-09-08",
+  "companies_processed": 5,
+  "results": [
+    {
+      "row_number": 40,
+      "company_name": "Alliance Marketing",
+      "city": "Orlando",
+      "state": "Florida",
+      "phone": {"number": "(407) 447-6000", "confidence": 8},
+      "email": {"address": "Info@alliedmarketinginsurance.com", "confidence": 7},
+      "website": {"url": "www.alliancecommunications.com", "confidence": 8},
+      "address": "5135 Adanson Street, Orlando, FL"
+    },
+    {
+      "row_number": 41,
+      "company_name": "Alpha Dog",
+      "city": "Cleveland",
+      "state": "Ohio",
+      "phone": {"number": "(740) 815-3044", "confidence": 7},
+      "email": {"address": null, "confidence": 0},
+      "website": {"url": "www.alphadoginc.com", "confidence": 8},
+      "address": "752 N. State St. PMB 115, Westerville, OH 43082",
+      "notes": "Closest Ohio location is in Westerville, not Cleveland"
+    },
+    {
+      "row_number": 49,
+      "company_name": "Animoto",
+      "city": "New York",
+      "state": "New York",
+      "phone": {"number": "(888) 660-2498", "confidence": 9},
+      "email": {"address": null, "confidence": 0},
+      "website": {"url": "www.animoto.com", "confidence": 10},
+      "address": "214 Sullivan St Ste 2F, New York, NY 10012"
+    },
+    {
+      "row_number": 50,
+      "company_name": "Annex Cloud",
+      "city": "Los Angeles",
+      "state": "California",
+      "phone": {"number": "(866) 802-8806", "confidence": 9},
+      "email": {"address": "info@annexcloud.com", "confidence": 9},
+      "website": {"url": "www.annexcloud.com", "confidence": 10},
+      "address": "Suite 230, Los Angeles, CA"
+    }
+  ]
+}

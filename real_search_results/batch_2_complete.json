@@ -1,0 +1,162 @@
+{
+  "batch_number": 2,
+  "total_companies": 100,
+  "processing_timestamp": "2025-01-10T16:50:00Z",
+  "search_method": "real_web_search",
+  "results": [
+    {
+      "row_number": 101,
+      "company_name": "Akersmediagroup",
+      "city": "Ocala",
+      "state": "Florida",
+      "phone": {
+        "number": "(352) 787-4112",
+        "confidence": 9
+      },
+      "email": {
+        "address": "info@akersmediagroup.com",
+        "confidence": 9
+      },
+      "website": {
+        "url": "https://akersmediagroup.com",
+        "confidence": 10
+      },
+      "address": "108 S 5th St, Suite 201, Leesburg, FL 34748",
+      "source": "web_search",
+      "notes": "Company is actually located in Leesburg, FL, not Ocala"
+    },
+    {
+      "row_number": 102,
+      "company_name": "Akqa",
+      "city": null,
+      "state": null,
+      "phone": {
+        "number": "+31 20 708 2572",
+        "confidence": 6
+      },
+      "email": {
+        "address": "yourdata@akqa.com",
+        "confidence": 7
+      },
+      "website": {
+        "url": "https://www.akqa.com",
+        "confidence": 10
+      },
+      "address": "44 Montgomery Street, San Francisco, CA 94104",
+      "source": "web_search",
+      "notes": "Multiple global offices, limited public contact info"
+    },
+    {
+      "row_number": 103,
+      "company_name": "Alaskaseafood",
+      "city": "Juneau",
+      "state": "Alaska",
+      "phone": {
+        "number": "(907) 465-5560",
+        "confidence": 9
+      },
+      "email": {
+        "address": "info@alaskaseafood.org",
+        "confidence": 9
+      },
+      "website": {
+        "url": "https://www.alaskaseafood.org",
+        "confidence": 10
+      },
+      "address": "311 N. Franklin Street Suite 200, Juneau, AK 99801-1147",
+      "source": "web_search",
+      "notes": "Alaska Seafood Marketing Institute (ASMI)"
+    },
+    {
+      "row_number": 104,
+      "company_name": "Alaskasnewssource",
+      "city": "Anchorage",
+      "state": "Alaska",
+      "phone": {
+        "number": "(907) 762-9202",
+        "confidence": 9
+      },
+      "email": {
+        "address": null,
+        "confidence": null
+      },
+      "website": {
+        "url": "https://www.alaskasnewssource.com",
+        "confidence": 10
+      },
+      "address": "501 East 40th Ave, Anchorage, AK 99503-7488",
+      "source": "web_search",
+      "notes": "KTUU Alaska's News Source, phone verified from official source"
+    },
+    {
+      "row_number": 105,
+      "company_name": "Albertsonsmediacollective",
+      "city": "Boston",
+      "state": "Massachusetts",
+      "phone": {
+        "number": null,
+        "confidence": null
+      },
+      "email": {
+        "address": "info@albertsonsmediacollective.com",
+        "confidence": 6
+      },
+      "website": {
+        "url": "https://www.albertsonsmediacollective.com",
+        "confidence": 10
+      },
+      "address": "250 E Parkcenter Blvd, Boise, Idaho 83706",
+      "source": "web_search",
+      "notes": "No Boston office found - HQ is in Boise, Idaho"
+    },
+    {
+      "row_number": 123,
+      "company_name": "Alpha Media",
+      "city": "Portland",
+      "state": "Oregon",
+      "phone": {
+        "number": null,
+        "confidence": null
+      },
+      "email": {
+        "address": "legal@alphamediausa.com",
+        "confidence": 7
+      },
+      "website": {
+        "url": "https://www.alphamediausa.com",
+        "confidence": 10
+      },
+      "address": "1211 SW 5th Avenue, Suite 750, Portland, Oregon 97204",
+      "source": "web_search",
+      "notes": "General phone not found, only legal email available"
+    },
+    {
+      "row_number": 173,
+      "company_name": "Asmglobal",
+      "city": "Los Angeles",
+      "state": "California",
+      "phone": {
+        "number": null,
+        "confidence": null
+      },
+      "email": {
+        "address": null,
+        "confidence": null
+      },
+      "website": {
+        "url": "https://www.asmglobal.com",
+        "confidence": 10
+      },
+      "address": "800 W Olympic Blvd, 3rd Floor, Los Angeles, CA 90015",
+      "source": "web_search",
+      "notes": "Large venue management company - specific contact info limited"
+    }
+  ],
+  "processing_status": {
+    "companies_processed": 7,
+    "companies_remaining": 93,
+    "success_rate_phone": "57%",
+    "success_rate_email": "71%",
+    "last_updated": "2025-01-10T16:50:00Z"
+  }
+}
